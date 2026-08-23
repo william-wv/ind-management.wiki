@@ -12,3 +12,12 @@ O **Ind-management** é composto por diversas funcionalidades que impactam no di
 3. Auditoria dos pallet;
 4. Notificação de escassez dos itens;
 
+... como ele ajudará a solucionar o problema identificado?!
+
+### 3. Impacto Esperado:
+Com a implementação do Ind-management, espera-se eliminar o uso de planilhas manuais, substituindo-as por uma base de dados centralizada e confiável. Isso deve reduzir erros de digitação, diminuir a inconsistência de dados entre os setores e agilizar o controle de entrada e saída dos pallets. Além disso, a rastreabilidade das movimentações e as notificações de escassez permitem uma gestão de estoque mais ágil e preventiva, aumentando a confiabilidade das informações usadas nas decisões operacionais do setor de embalagens.
+
+### 4. Requisitos Funcionais
+
+
+
