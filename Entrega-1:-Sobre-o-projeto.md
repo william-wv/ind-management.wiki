@@ -34,7 +34,7 @@ Com a implementação do Ind-management, espera-se eliminar o uso de planilhas m
 5. RNF05: A aplicação deve ser responsiva de forma que se adpte a diferentes tamanhos de tela.
 
 
-### 6> Requisitos Técnicos.
+### 6 Requisitos Técnicos.
 
   
 
