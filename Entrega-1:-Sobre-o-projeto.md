@@ -18,12 +18,27 @@ O **Ind-management** é composto por diversas funcionalidades que impactam no di
 Com a implementação do Ind-management, espera-se eliminar o uso de planilhas manuais, substituindo-as por uma base de dados centralizada e confiável. Isso deve reduzir erros de digitação, diminuir a inconsistência de dados entre os setores e agilizar o controle de entrada e saída dos pallets. Além dite asso, a rastreabilidade das movimentações e as notificações de escassez permitem uma gestão de estoque mais ágil e preventiva, aumentando a confiabilidade das informações usadas nas decisões operacionais do setor de embalagens.
 
 ### 4. Requisitos Funcionais:
-1. RF01: A aplicação deve permitir o cadastro de ususarios por meio de email e senha, somente usuarios com previlégios conseguem criar usuários;
+1. RF01: A aplicação deve permitir o cadastro de usuários por meio de email e senha, somente usuarios com previlégios conseguem criar usuários;
 2. RF02: A aplicação deve permitir o cadastro de pallets;
-3. RF03: A aplicação deve realizar uma auditoria que faça a conferência das quantidades de itens em estoque;
+3. RF03: A aplicação deve registrar mostrar um histórico de todas as movimentações de entrada e saida de pallets, contendo data da movimentação, quem movimentou, oque foi movimentado, e quantidade;
 4. RF04: A aplicação deve apresentar estatisticas sobre o estoque como quantidade total, ....
 5. RF05: A aplicação deve notificar quando o os itens do estoque estiverem escassos ajudando a prevenir a falta de materiais no estoque.
 6. RF06: A aplicação deve realizar a integração dos itens no sistema, com a quatidade respectiva e deve registrar consumo quando aqueles itens forem utilizados pelo setor.
+
+### 5. Requisitos Não Funcionais.
+
+1. RNF01: A senha do usuário deve ser armazenada em forma de hash;
+2. RNF02: O sistema deve ser baseado no padrão de arquitetura MVC orientado a objetos.
+3. RNF03: O sistema deve realizar autenticação com base nos dados de login do usuário, não permitindo a entrada de usuários não cadastrados. 
+4. RNF04: O sistema deve fazer tratamento de erros, informando o usuário e evitando a queda da aplicação.
+5. RNF05: A aplicação deve ser responsiva de forma que se adpte a diferente tamanhos de tela.
+
+
+### 6> Requisitos Técnicos.
+
+  
+
+
 
 
 
