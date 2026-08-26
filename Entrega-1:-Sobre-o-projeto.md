@@ -31,7 +31,7 @@ Com a implementação do Ind-management, espera-se eliminar o uso de planilhas m
 2. RNF02: O sistema deve ser baseado no padrão de arquitetura MVC orientado a objetos.
 3. RNF03: O sistema deve realizar autenticação com base nos dados de login do usuário, não permitindo a entrada de usuários não cadastrados. 
 4. RNF04: O sistema deve fazer tratamento de erros, informando o usuário e evitando a queda da aplicação.
-5. RNF05: A aplicação deve ser responsiva de forma que se adpte a diferente tamanhos de tela.
+5. RNF05: A aplicação deve ser responsiva de forma que se adpte a diferentes tamanhos de tela.
 
 
 ### 6> Requisitos Técnicos.
