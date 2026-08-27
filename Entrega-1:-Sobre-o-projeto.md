@@ -21,7 +21,7 @@ Com a implementação do Ind-management, espera-se eliminar o uso de planilhas m
 1. RF01: A aplicação deve permitir o cadastro de usuários por meio de nome, email e senha;
 2. RF02: A aplicação deve permitir o cadastro de pallets, por meio do item, largura, comprimentoe quantidade;
 3. RF03: A aplicação deve registrar mostrar um histórico de todas as movimentações de entrada e saida de pallets, contendo data da movimentação, quem movimentou, oque foi movimentado, e quantidade;
-4. RF04: A aplicação deve apresentar estatisticas sobre o estoque como quantidade total, ....
+4. RF04: A aplicação deve apresentar estatisticas sobre o estoque como quantidade total, pallet mais utilizado no mês ....
 5. RF05: A aplicação deve notificar quando o os itens do estoque estiverem escassos ajudando a prevenir a falta de materiais no estoque.
 6. RF06: A aplicação deve realizar a integração dos itens no sistema, com a quatidade respectiva e deve registrar consumo quando aqueles itens forem utilizados pelo setor;
 
