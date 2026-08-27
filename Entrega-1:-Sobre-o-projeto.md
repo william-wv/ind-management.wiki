@@ -24,6 +24,7 @@ Com a implementação do Ind-management, espera-se eliminar o uso de planilhas m
 4. RF04: A aplicação deve apresentar estatisticas sobre o estoque como quantidade total, pallet mais utilizado no mês ....
 5. RF05: A aplicação deve notificar quando o os itens do estoque estiverem escassos ajudando a prevenir a falta de materiais no estoque.
 6. RF06: A aplicação deve realizar a integração dos itens no sistema, com a quatidade respectiva e deve registrar consumo quando aqueles itens forem utilizados pelo setor;
+7. RF07: A aplicação deve permitie que o usuarios pesquise determinados pallets, pelo item ou por seus formatos.(comprimento, largura).
 
 ### 5. Requisitos Não Funcionais.
 
