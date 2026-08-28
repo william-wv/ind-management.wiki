@@ -25,15 +25,15 @@ Com a implementação do Ind-management, espera-se eliminar o uso de planilhas m
 5. RF05: A aplicação deve notificar quando o os itens do estoque estiverem escassos ajudando a prevenir a falta de materiais no estoque.
 6. RF06: A aplicação deve realizar a integração dos itens no sistema, com a quatidade respectiva e deve registrar consumo quando aqueles itens forem utilizados pelo setor;
 7. RF07: A aplicação deve permitir que os usuários pesquisem determinados pallets, pelo item ou por seus formatos.(comprimento, largura).
+8. RF08: O sistema deve realizar autenticação com base nos dados de login do usuário, não permitindo a entrada de usuários não cadastrados;
 
 ### 5. Requisitos Não Funcionais.
 
 1. RNF01: A senha do usuário deve ser armazenada em forma de hash;
-2. RNF02: O sistema deve ser baseado no padrão de arquitetura MVC orientado a objetos;
-3. RNF03: O sistema deve realizar autenticação com base nos dados de login do usuário, não permitindo a entrada de usuários não cadastrados; 
-4. RNF04: O sistema deve fazer tratamento de erros, informando o usuário e evitando a queda da aplicação;
-5. RNF05: A aplicação deve ser responsiva de forma que se adpte a diferentes tamanhos de tela;
-6. RNF06: Somente usuários administradores podem cadastrar pallets e usuarios no sistema;
+2. RNF02: O sistema deve ser baseado no padrão de arquitetura MVC orientado a objetos; 
+3. RNF03: O sistema deve fazer tratamento de erros, informando o usuário e evitando a queda da aplicação;
+4. RNF04: A aplicação deve ser responsiva de forma que se adpte a diferentes tamanhos de tela;
+5. RNF05: Somente usuários administradores podem cadastrar pallets e usuarios no sistema;
 
 ### 6 Requisitos Técnicos.
 
