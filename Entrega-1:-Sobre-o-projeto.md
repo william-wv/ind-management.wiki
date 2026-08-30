@@ -43,11 +43,8 @@ Linguagem: PHP;
 
 **Integrantes:**
 
-1. Eduardo da Silva Michalczyszyn
-2. Nome do integrante 2
-3. Nome do integrante 3
-4. Nome do integrante 4
-
+1. Miguel Eduardo da Silva Michalczyszyn
+2. William W.
 
 
   
