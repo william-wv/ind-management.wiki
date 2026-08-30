@@ -39,7 +39,7 @@ Com a implementação do Ind-management, espera-se eliminar o uso de planilhas m
 
 Linguagem: PHP;
 
-### ## Equipe de Desenvolvimento
+### Equipe de Desenvolvimento
 
 **Integrantes:**
 
