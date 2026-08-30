@@ -18,8 +18,8 @@ A aplicação nada mais é que um gerenciador de estoque que controla os itens, 
 Com a implementação do Ind-management, espera-se eliminar o uso de planilhas manuais, substituindo-as por um sistema web de interface amigavel e com rastreamento de todas as movimentações possiveis. Isso deve reduzir erros de digitação, diminuir a inconsistência de dados entre os setores e agilizar o controle de entrada e saída dos pallets. Além dite asso, a rastreabilidade das movimentações e as notificações de escassez permitem uma gestão de estoque mais ágil e preventiva, aumentando a confiabilidade das informações usadas nas decisões operacionais do setor de embalagens.
 
 ### 4. Requisitos Funcionais:
-1. RF01: A aplicação deve permitir o cadastro de usuários por meio de nome, email e senha (inserindo apenas o pallet no sistema sem quantidade, criando para que fique visivel no sistema);
-2. RF02: A aplicação deve permitir o cadastro de pallets, por meio do item, largura, comprimento e quantidade;
+1. RF01: A aplicação deve permitir o cadastro de usuários por meio de nome, email e senha;
+2. RF02: A aplicação deve permitir o cadastro de pallets, por meio do item, largura, comprimento e quantidade zerada (inserindo apenas o pallet no sistema sem quantidade, criando para que fique visivel no sistema);
 3. RF03: A aplicação deve registrar mostrar um histórico de todas as movimentações de entrada e saida de pallets, contendo data da movimentação, quem movimentou, oque foi movimentado, e quantidade;
 4. RF04: A aplicação deve apresentar estatisticas sobre o estoque como quantidade total, formatos de pallet mais utilizados no mês ....
 5. RF05: A aplicação deve notificar quando o os itens do estoque estiverem em uma quantidade X, ajudando a prevenir a falta de materiais no estoque (a quantidade ainda a será definida).
