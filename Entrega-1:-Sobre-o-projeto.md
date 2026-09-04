@@ -15,7 +15,7 @@ O **Ind-management** é composto por diversas funcionalidades que impactam no di
 A aplicação nada mais é que um gerenciador de estoque que controla os itens, salva as movimentações, e avisa quando os itens estão escassos.
 
 ### 3. Impacto Esperado:
-Com a implementação do Ind-management, espera-se eliminar o uso de planilhas manuais, substituindo-as por um sistema web de interface amigavel e com rastreamento de todas as movimentações possiveis. Isso deve reduzir erros de digitação, diminuir a inconsistência de dados entre os setores e agilizar o controle de entrada e saída dos pallets. Além dite asso, a rastreabilidade das movimentações e as notificações de escassez permitem uma gestão de estoque mais ágil e preventiva, aumentando a confiabilidade das informações usadas nas decisões operacionais do setor de embalagens.
+Com a implementação do Ind-management, espera-se eliminar o uso de planilhas manuais, substituindo-as por um sistema web de interface amigavel e com rastreamento de todas as movimentações possiveis. Isso deve reduzir erros de digitação, diminuir a inconsistência de dados entre os setores e agilizar o controle de entrada e saída dos pallets. Além disso, a rastreabilidade das movimentações e as notificações de escassez permitem uma gestão de estoque mais ágil e preventiva, aumentando a confiabilidade das informações usadas nas decisões operacionais do setor de embalagens.
 
 ### 4. Requisitos Funcionais:
 1. RF01: A aplicação deve permitir o cadastro de usuários por meio de nome, email e senha;
