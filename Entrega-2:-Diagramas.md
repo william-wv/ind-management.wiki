@@ -24,5 +24,8 @@ link dos diagramas: https://app.diagrams.net/#G1jsugnxExlmYtT_dAP4EmteCyCNVfg-vE
 
 Não usamos até então
 
+---
+
+link da Apresentação: https://youtu.be/by1S6CHmgW8
 
 
