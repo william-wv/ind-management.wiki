@@ -8,3 +8,7 @@ O modelo do banco de dados é pensado e projetado para suprir as necessidades es
 
 ### Link do Vídeo
 
+
+### Uso de Inteligência Artificial
+
+
