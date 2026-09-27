@@ -4,8 +4,8 @@ O modelo do banco de dados é pensado e projetado para suprir as necessidades es
 
 <img width="937" height="628" alt="image" src="https://github.com/user-attachments/assets/5d4d7cdd-f422-450e-85d3-953c713fdf6c" />
 
-[link da modelagem](https://dbdiagram.io/d/6ab98cb45869425612aaa84c)
-[TESTE](https://google.com)
+[Link da modelagem](https://dbdiagram.io/d/6ab98cb45869425612aaa84c)
+
 
 
 ---
