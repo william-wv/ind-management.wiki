@@ -2,7 +2,7 @@
 
 O modelo do banco de dados é pensado e projetado para suprir as necessidades essenciais de uma empresa onde a principal funcionalidade é ter o controle total dos pallets da empresa. 
 
-<img width="937" height="628" alt="image" src="https://github.com/user-attachments/assets/5d4d7cdd-f422-450e-85d3-953c713fdf6c" />
+<img width="859" height="585" alt="image" src="https://github.com/user-attachments/assets/51eef5db-ff4e-45cc-8536-c7785617c3f8" />
 
 [Link da modelagem](https://dbdiagram.io/d/6ab98cb45869425612aaa84c)
 
