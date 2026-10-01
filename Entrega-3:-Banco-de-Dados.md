@@ -13,7 +13,7 @@ O modelo do banco de dados é pensado e projetado para suprir as necessidades es
 ### Link do Vídeo
 
 [Miguel](https://youtu.be/uHLL1Oq_KBo)
-[WIlliam](https://youtu.be/STMJP-1zX5U)
+[WIlliam](https://youtu.be/t7boF9jUPhI)
 
 ### Uso de Inteligência Artificial
 
