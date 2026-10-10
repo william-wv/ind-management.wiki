@@ -31,7 +31,7 @@
 
 **Equipe**
 
-- [Mantenedores](Mantenedores.md)
+- [Mantenedores](Mantenedores)
 
 ---
 
