@@ -10,7 +10,7 @@
 
 **Guias**
 - [Instalação e Execução](Instalacao-e-Execucao)
-- [Uso de IA](Uso-de-Inteligencia-Artificial)
+<!--  - [Uso de IA](Uso-de-Inteligencia-Artificial) --> 
 
 **Projeto**
 - [Mantenedores](Mantenedores)
