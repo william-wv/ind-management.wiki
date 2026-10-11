@@ -60,7 +60,7 @@ http://localhost:8081
 
 | Perfil | E-mail | Senha |
 |---|---|---|
-| `admin` | `fulano@example.com` | `123456` |
+| `admin` | `admin@example.com'` | `admin` |
 | `basic` | `fulano1@example.com` | `123456` |
 
 ## Testes e qualidade
