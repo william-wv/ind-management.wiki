@@ -12,7 +12,7 @@ Esta entrega implementa a autenticação e o controle de acesso do sistema:
 - Listagem de usuários, acessível somente ao administrador.
 - Testes automatizados de aceitação (Codeception + Selenium), de acesso às rotas e unitários (PHPUnit).
 
-**Pull Request principal:** [#5 — feat/auth](https://github.com/william-wv/ind-management/pull/5) <!-- TODO: trocar N pelo número do PR -->
+**Pull Request principal:** [#6 — feat/auth](https://github.com/william-wv/ind-management/pull/6) 
 
 ## Propósito da funcionalidade
 
