@@ -97,3 +97,9 @@ Todo código gerado foi revisado, executado localmente (PHPUnit, Codeception, PH
 **Prompt:** "no login, onde deve ficar a lógica de senha: no controller ou no model?"
 
 **Resultado:** a IA mostrou como o projeto divide as responsabilidades. O **model** `User` concentra a regra de negócio: gera o hash no `__set` quando `password` é atribuído e confere a senha em `authenticate()` com `password_verify`. O **controller** `AuthenticationsController` só orquestra: lê os parâmetros, chama `User::findByEmail()` e `authenticate()`, grava a sessão com `Auth::login()` e redireciona. A **view** `authentications/new.phtml` apenas exibe o formulário. Conclusão: manter a regra no model deixa o controller enxuto e permite testar a senha em `UserTest` sem HTTP.
+
+---
+
+#### Video apresentação
+
+- [William](https://youtu.be/r95oIP9nWvQ)
