@@ -7,6 +7,8 @@
 - [2. Diagramas](Entrega-2%3A-Diagramas)
 - [3. Banco de Dados](Entrega-3%3A-Banco-de-Dados)
 - [4. Autenticação](Entrega-4%3A-Autenticação)
+- [5. Crud](Entrega-5%3A-Autenticação)
+
 
 **Guias**
 - [Instalação e Execução](Instalacao-e-Execucao)
