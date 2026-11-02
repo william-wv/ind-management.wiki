@@ -58,3 +58,8 @@ As alterações foram verificadas com testes automatizados e análise de qualida
 - `./run phpstan` passou sem erros.
 
 A IA foi usada como ferramenta de apoio; a implementação e a conferência dos resultados foram feitas no contexto do próprio projeto.
+
+#### Video apresentação
+
+
+- [Miguel](https://youtu.be/xnKb2f50bmU)
