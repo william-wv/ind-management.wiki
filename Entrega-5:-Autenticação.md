@@ -28,6 +28,8 @@ As rotas seguem o padrão REST, usando `/pallets` como recurso e os métodos HTT
 
 As operações de cadastro e exclusão são restritas a administradores. As demais rotas do módulo exigem autenticação.
 
+link da PR https://github.com/william-wv/ind-management/pull/8
+
 ## Uso de Inteligência Artificial
 
 Durante o desenvolvimento, foi utilizado o assistente de IA integrado ao Copilot no VS Code para apoiar o aprendizado e a implementação. A IA foi usada como apoio: as sugestões foram analisadas, adaptadas ao projeto e verificadas com testes e ferramentas de qualidade.
