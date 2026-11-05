@@ -64,3 +64,11 @@ A IA foi usada como ferramenta de apoio; a implementação e a conferência dos 
 
 - [Miguel](https://youtu.be/xnKb2f50bmU)
 - [William](https://youtu.be/QPSayCiWvH8)
+
+#### Referências
+
+- Ruby on Rails for Agile Web Development, cap. 4: CRUD Operations and Database Management
+- ASP.NET 3.5 Application Architecture and Design (Vivek Thakur, Packt), cap. 5: Model View Controller
+- Mastering Xamarin.Forms (Ed Snider, Packt), cap. 2: MVVM and Data Binding
+- RESTful Web API Design with Node.js (Valentin Bojinov, Packt), cap. 1: REST – What You Did Not Know (seção REST fundamentals)
+
