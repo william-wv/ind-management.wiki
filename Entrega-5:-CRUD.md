@@ -63,3 +63,4 @@ A IA foi usada como ferramenta de apoio; a implementação e a conferência dos 
 
 
 - [Miguel](https://youtu.be/xnKb2f50bmU)
+- [William](https://youtu.be/QPSayCiWvH8)
