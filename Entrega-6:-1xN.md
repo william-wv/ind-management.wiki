@@ -76,6 +76,6 @@ entrega, nas seguintes frentes:
 
 
 ## Video
-link -
+- [acesse aqui](https://youtu.be/eo-BQ7GyUe8)
 
 [LINK DO PR] — 
