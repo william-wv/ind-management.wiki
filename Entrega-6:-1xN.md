@@ -25,6 +25,23 @@ foto pertence a exatamente um Pallet.
 
 ## Uso de Inteligência artificial
 
+Utilizei o **Claude Code** (Anthropic) como assistente de desenvolvimento ao longo desta
+entrega, nas seguintes frentes:
+
+- **Implementação da feature**: apoio na escrita do serviço `UploaderPhotos`, do model
+  `Photo` e da relação `HasMany`/`BelongsTo` com `Pallet`, seguindo os padrões já existentes
+  no framework do próprio projeto.
+- **Escrita de testes**: criação dos testes unitários (`PhotoTest`, `UploaderPhotosTest`,
+  `UploaderPhotosPersistenceTest`) e do teste de integração do fluxo completo de upload/
+  visualização/remoção de fotos.
+- **Depuração de CI**: diagnóstico de duas falhas reais no pipeline do GitHub Actions antes
+  do push — (1) um bug pré-existente na validação de unicidade (`Lib\Validations`) que
+  comparava valores de colunas `DECIMAL` em formatos diferentes, e (2) uma falha nos testes
+  de integração causada por uma pasta de upload criada com dono `root` por um teste unitário,
+  que depois bloqueava a escrita do processo `www-data` responsável pelo upload real. Para
+  investigar essa segunda causa, a IA reproduziu o pipeline do zero (clone limpo, mesma ordem
+  de passos do workflow) até isolar exatamente onde a permissão quebrava.
+
 
 
 ## Link para o Pull Request
