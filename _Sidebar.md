@@ -8,6 +8,7 @@
 - [3. Banco de Dados](Entrega-3%3A-Banco-de-Dados)
 - [4. Autenticação](Entrega-4%3A-Autenticação)
 - [5. Crud](Entrega-5%3A-CRUD)
+- [6. 1xN ](Entrega-6%3A-1xN)
 
 
 **Guias**
