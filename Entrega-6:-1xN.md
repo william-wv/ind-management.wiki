@@ -78,4 +78,4 @@ entrega, nas seguintes frentes:
 ## Video
 - [acesse aqui](https://youtu.be/eo-BQ7GyUe8)
 
-[LINK DO PR] — 
+- [LINK DO PR](https://github.com/william-wv/ind-management/pull/11)
