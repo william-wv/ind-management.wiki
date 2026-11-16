@@ -43,8 +43,39 @@ entrega, nas seguintes frentes:
   de passos do workflow) até isolar exatamente onde a permissão quebrava.
 
 
+## Referências Bibliográficas
 
-## Link para o Pull Request
+**Chave Estrangeira (FK) e Integridade Referencial**
+> ELMASRI, Ramez; NAVATHE, Shamkant B. **Fundamentals of Database Systems**. 7ª ed. Pearson, 2015.
+> — Capítulo "The Relational Data Model and Relational Database Constraints".
 
+> SILBERSCHATZ, Abraham; KORTH, Henry F.; SUDARSHAN, S. **Database System Concepts**. 7ª ed. McGraw-Hill, 2019.
+> — Capítulo sobre o modelo relacional em SQL, seção de integridade referencial (foreign key constraints).
+
+**Ações referenciais (CASCADE / SET NULL / RESTRICT)**
+> ELMASRI; NAVATHE, op. cit. — seção sobre "referential triggered actions" (SET NULL, CASCADE, RESTRICT).
+
+> Oracle Corporation. **MySQL 8.4 Reference Manual** — seção "FOREIGN KEY Constraints". Disponível em: https://dev.mysql.com/doc/refman/8.4/en/create-table-foreign-keys.html
+
+**multipart/form-data (enctype)**
+> GOURLEY, David; TOTTY, Brian. **HTTP: The Definitive Guide**. O'Reilly, 2002.
+> — Capítulo sobre entidades HTTP e tipos de conteúdo.
+
+> WELLING, Luke; THOMSON, Laura. **PHP and MySQL Web Development**. 5ª ed. Addison-Wesley, 2016.
+> — Capítulo sobre manipulação de formulários e upload de arquivos (`enctype="multipart/form-data"`, `$_FILES`).
+
+**MIME Type**
+> GOURLEY; TOTTY, op. cit. — capítulo sobre negociação de conteúdo e tipos MIME (`Content-Type`).
+
+> KUROSE, James F.; ROSS, Keith W. **Computer Networking: A Top-Down Approach**. 8ª ed. Pearson, 2021.
+> — Capítulo da camada de aplicação, seção sobre HTTP e o cabeçalho `Content-Type`.
+
+**RFCs (normas técnicas, caso aceitas como referência)**
+> IETF. RFC 7578 — *Returning Values from Forms: multipart/form-data*.
+> IETF. RFC 2045/2046 — *Multipurpose Internet Mail Extensions (MIME)*.
+
+
+## Video
+link -
 
 [LINK DO PR] — 
