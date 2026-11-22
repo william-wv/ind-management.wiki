@@ -47,6 +47,12 @@ O índice `UNIQUE (movement_id, pallet_id)` impede que o mesmo pallet apareça m
 
 O formulário permite remover uma linha da seleção antes do envio. Após o registro, a política é preservar o histórico: uma correção deve ser registrada por uma nova movimentação, em vez de apagar uma movimentação anterior.
 
+### Consistência entre interface e validação no servidor
+
+A interface mostra a opção de adicionar vários pallets somente para inventário, mas o serviço atualmente processa todas as linhas recebidas para qualquer tipo. A regra de permitir múltiplos pallets apenas em inventário também precisa ser validada no servidor; ocultar linhas no navegador não protege a regra contra uma requisição POST alterada.
+
+Além disso, a interface permite informar zero como contagem de inventário, enquanto o serviço rejeita quantidades menores ou iguais a zero. Essa validação precisa ser alinhada para que um inventário com saldo físico zero possa ser registrado.
+
 ## Funcionamento do framework
 
 ### `BelongsToMany`
