@@ -9,6 +9,7 @@
 - [4. Autenticação](Entrega-4%3A-Autenticação)
 - [5. Crud](Entrega-5%3A-CRUD)
 - [6. 1xN ](Entrega-6%3A-1xN)
+- [7. N:N — Movimentações](Entrega-7%3A-N%3AN)
 
 
 **Guias**
