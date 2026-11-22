@@ -14,8 +14,6 @@ A relação entre `movements` e `pallets` é muitos-para-muitos (N:N), represent
 - As gravações da movimentação, dos vínculos e dos saldos são agrupadas em uma transação do banco de dados.
 - Movimentações registradas preservam o histórico. A remoção de uma linha durante o preenchimento do formulário retira o pallet da seleção antes do envio; não apaga uma movimentação já registrada.
 
-> **Pull Request:** a vincular após a abertura do PR desta entrega.
-
 ## Modelagem da relação
 
 ```text
@@ -36,24 +34,7 @@ Pallet 1 ── N PalletMovement
 
 O índice `UNIQUE (movement_id, pallet_id)` impede que o mesmo pallet apareça mais de uma vez na mesma movimentação. O mesmo pallet pode, porém, participar de outras movimentações. As chaves estrangeiras com `ON DELETE RESTRICT` impedem excluir um pallet ou uma movimentação que ainda tenha detalhes relacionados.
 
-## Fluxo da aplicação
 
-1. `GET /movements` abre o formulário e carrega os pallets cadastrados.
-2. O formulário envia `movement[type]`, `movement[observation]` e uma lista `pallet_movements[index][pallet_id|quantity]`.
-3. O controller obtém o usuário autenticado e delega o processamento ao serviço `App\Services\MovePallet`.
-4. O serviço valida o tipo e a quantidade, grava a movimentação, calcula o saldo de cada pallet, grava uma linha de `PalletMovement` e atualiza o estoque.
-5. `Database::transaction()` confirma tudo em caso de sucesso. Se uma etapa lança uma exceção, a transação é desfeita para evitar uma operação parcialmente gravada.
-6. `GET /movements/history` mostra o histórico, incluindo tipo, usuário, observação e pallets com quantidade e saldos antes/depois.
-
-O formulário permite remover uma linha da seleção antes do envio. Após o registro, a política é preservar o histórico: uma correção deve ser registrada por uma nova movimentação, em vez de apagar uma movimentação anterior.
-
-### Consistência entre interface e validação no servidor
-
-A interface mostra a opção de adicionar vários pallets somente para inventário, mas o serviço atualmente processa todas as linhas recebidas para qualquer tipo. A regra de permitir múltiplos pallets apenas em inventário também precisa ser validada no servidor; ocultar linhas no navegador não protege a regra contra uma requisição POST alterada.
-
-Além disso, a interface permite informar zero como contagem de inventário, enquanto o serviço rejeita quantidades menores ou iguais a zero. Essa validação precisa ser alinhada para que um inventário com saldo físico zero possa ser registrado.
-
-## Funcionamento do framework
 
 ### `BelongsToMany`
 
@@ -102,29 +83,6 @@ JSON é um formato textual para representar dados estruturados. É comum em APIs
 
 **Referência:** FLANAGAN, David. *JavaScript: The Definitive Guide*. 7. ed. O'Reilly Media, 2020. Documentação complementar: [MDN — XMLHttpRequest.readyState](https://developer.mozilla.org/docs/Web/API/XMLHttpRequest/readyState), [MDN — Promise](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise) e [MDN — async function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/async_function).
 
-## Roteiro de demonstração e aceitação
-
-1. Abrir o formulário de movimentação e registrar uma entrada.
-2. Registrar uma saída válida e verificar os saldos anterior e posterior.
-3. Tentar uma saída maior que o saldo e confirmar que a operação não deixa alterações parciais.
-4. Registrar um inventário com mais de um pallet e conferir os detalhes na página de histórico.
-5. Retirar uma linha da seleção antes de enviar e confirmar que aquele pallet não é incluído.
-6. Tentar excluir um pallet ou uma movimentação que tenha linhas dependentes e verificar a restrição de integridade referencial.
-7. Para a demonstração Ajax exigida, enviar a operação sem navegação e inspecionar método, URL, payload, resposta e formato no DevTools. Esse cenário depende da implementação do envio Ajax.
-8. Verificar que as rotas de movimentação exigem autenticação.
-
-### Testes automatizados
-
-Os cenários a cobrir incluem criação de movimentação e linhas associadas, atualização do estoque, saldo insuficiente, falha intermediária com rollback, listagem do histórico e acesso sem autenticação. Os comandos gerais usados pelo projeto na CI são:
-
-```sh
-./run test tests/Unit
-./run test tests/Integration
-./run test:browser
-```
-
-**Resultado registrado nesta página:** ainda não há testes específicos de movimentação no repositório no momento da documentação, portanto esses comandos não são declarados como evidência de aprovação da feature.
-
 ## Uso de Inteligência Artificial
 
 ### Ferramenta e finalidade
@@ -139,9 +97,7 @@ Os cenários a cobrir incluem criação de movimentação e linhas associadas, a
 |---|---|
 | “Por que no model de `PalletMovement` é `belongsTo`?” | Foi esclarecido que cada linha de `pallet_movements` aponta para exatamente um pallet e uma movimentação; a cardinalidade de vários pallets fica nos models `Movement` e `Pallet`, via `HasMany`. |
 | “O que é uma linha intermediária? É uma linha de uma terceira tabela?” | A IA explicou que cada linha de `pallet_movements` liga um pallet a uma movimentação e registra os dados próprios dessa associação, como quantidade e saldos. |
-| “Por que `User` e `Movement` não é N:N?” | Foi explicado que `movements.user_id` identifica um único usuário por movimentação; assim, `User hasMany Movement` e `Movement belongsTo User`. |
 | “Como acesso o ID do pallet no controller pelo `name`?” | Foi mostrado como `pallet_movements[0][pallet_id]` chega como `pallet_movements[0]['pallet_id']` e pode ser percorrido com `getParam('pallet_movements')` e `foreach`. |
-| “Como o ID do backend aparece no HTML e volta no POST?” | Foi explicado que o `value` de cada `<option>` contém o ID; o navegador envia apenas o `value` selecionado junto ao `name` do campo. |
 | “Como manter a transação usando a mesma conexão PDO?” | Foi identificado que os models precisam usar a mesma conexão em que a transação foi iniciada; a camada `Database` foi ajustada para compartilhar a conexão e oferecer `transaction()`. |
 
 ## Referências
