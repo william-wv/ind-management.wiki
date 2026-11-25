@@ -114,4 +114,4 @@ Link do PR: [NxN](https://github.com/william-wv/ind-management/pull/12)
 
 ## Video
 
-Link do PR: [Miguel]()
+Link do video: [Miguel](https://youtu.be/DRxP4rSvyFc)
