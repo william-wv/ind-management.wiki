@@ -110,4 +110,4 @@ JSON é um formato textual para representar dados estruturados. É comum em APIs
 
 ## Pull Request
 
-Link do PR: [a preencher quando o PR desta entrega for criado.](https://github.com/william-wv/ind-management/pull/12)
+Link do PR: [NxN](https://github.com/william-wv/ind-management/pull/12)
